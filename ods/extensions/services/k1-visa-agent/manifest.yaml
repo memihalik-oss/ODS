@@ -1,0 +1,9 @@
+name: k1-visa-agent
+version: 1.0.0
+port: 8085
+health_endpoint: /health
+category: agent
+hermes_compatible: true
+gpu_backends: [cpu, nvidia, amd]
+description: Specialized RAG + drafting agent for K-1 visa, I-130, and family tracker docs. Integrates Jonah logs and legal PDFs.
+depends_on: [llama-server, qdrant, open-webui]
