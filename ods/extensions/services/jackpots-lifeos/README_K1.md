@@ -1,0 +1,1 @@
+K-1 Tracker activated. Drop photos/PDFs to data/jackpots/k1-docs/. Voice note → draft I-134F + calendar reminder. VAULT-safe. Aligns ACTIVE.md #1.

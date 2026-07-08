@@ -1,0 +1,1 @@
+{"name":"K1 Draft & Calendar","nodes":[{"type":"trigger","parameters":{"cron":"0 9 * * *"}},{"type":"httpRequest","parameters":{"method":"POST","url":"http://llama-server:8080/v1/chat"}},{"type":"calendar","parameters":{"action":"create_event"}}]}

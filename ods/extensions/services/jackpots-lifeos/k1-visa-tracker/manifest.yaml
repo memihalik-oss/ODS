@@ -1,0 +1,25 @@
+schema_version: ods.services.v1
+compatibility:
+  ods_min: "2.5.0"
+
+service:
+  id: k1-visa-tracker
+  name: 📋 K-1 Visa + Jonah Tracker
+  port: 8081
+  health: /health
+  container_name: ods-k1-visa-tracker
+  category: recommended
+  depends_on:
+    - llama-server
+    - n8n
+    - qdrant
+  gpu_backends: [nvidia, amd]
+  env_vars:
+    - LLM_URL=http://llama-server:8080/v1
+    - QDRANT_COLLECTION=k1_evidence
+    - N8N_WORKFLOW=k1_draft
+  features:
+    - id: k1-tracker
+      name: K-1 Tracker Agent
+      description: Voice → RAG visa docs → auto-drafts + n8n calendar
+      icon: visa
